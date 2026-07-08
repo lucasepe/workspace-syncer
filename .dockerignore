@@ -1,0 +1,23 @@
+.git
+.gitignore
+.dockerignore
+
+# Local build outputs and generated tools
+bin/
+dist/
+build/
+workspace-syncer
+
+# Files not needed to compile the controller image
+config/
+examples/
+README.md
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

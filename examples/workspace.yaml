@@ -1,0 +1,11 @@
+apiVersion: platform.example.io/v1alpha1
+kind: Workspace
+metadata:
+  name: team-a
+spec:
+  sourceNamespace: team-a
+  targetNamespace: managed-team-a
+  sync:
+    configMaps: true
+  limits:
+    maxConfigMaps: 50

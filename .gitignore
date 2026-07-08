@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+dist/
+build/
+workspace-syncer
+
+# Go test and coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Local environment files
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
